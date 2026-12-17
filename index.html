@@ -9,6 +9,9 @@
 <meta property="og:title" content="Hi, I'm Florian.">
 <meta property="og:description" content="Three jobs, one thread: I like watching people grow. The tech is how. People are why.">
 <meta property="og:url" content="https://fcartier.github.io/">
+<meta property="og:image" content="https://fcartier.github.io/video-call.jpg">
+<meta property="og:image:alt" content="Illustration of Florian waving hello on a video call from his desk">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,7 +43,7 @@ a:focus-visible{outline:3px solid #2F4FE0;outline-offset:4px}
 
 /* Hero */
 .hero{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(48px,7vw,96px);padding-top:clamp(32px,6vw,72px);padding-bottom:clamp(72px,8vw,112px)}
-.hero-text{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero-text{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px}
 .hello{font-size:30px;transform:rotate(-2deg);transform-origin:left center}
 h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(60px,8.4vw,120px);line-height:.94;letter-spacing:-.04em}
 .lead{font-size:clamp(19px,1.6vw,22px);line-height:1.55;color:#3A4152;max-width:560px}
@@ -49,13 +52,12 @@ h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;background:#1C2230;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:17px}
 .btn:hover{background:#2F4FE0;color:#FFFFFF}
 .text-link{display:inline-flex;align-items:center;min-height:54px;font-weight:600;font-size:17px;text-underline-offset:6px}
-.hero-photo{flex:0 1 400px;min-width:0;width:100%;display:flex;justify-content:center}
-.polaroid{width:100%;max-width:380px;padding:16px 16px 18px;background:#FFFFFF;border-radius:6px;box-shadow:0 1px 2px rgba(28,34,48,.08),0 22px 48px rgba(28,34,48,.14);transform:rotate(2.5deg);display:flex;flex-direction:column;gap:12px}
-.photo{position:relative;width:100%;aspect-ratio:4/5;border-radius:2px;background:#E9ECF2;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.photo-placeholder{font-family:'Caveat',cursive;font-weight:600;font-size:26px;color:#4E5566;text-align:center;padding:0 24px}
-.photo.has-photo .photo-placeholder{display:none}
-.polaroid figcaption{font-size:28px;text-align:center}
+.hero-photo{flex:1 1 480px;min-width:0;width:100%;display:flex;justify-content:center}
+.call{width:100%;max-width:560px;display:flex;flex-direction:column;gap:14px}
+.call-tile{position:relative;border-radius:22px;overflow:hidden;background:#E9ECF2;box-shadow:0 0 0 3px #2F4FE0,0 1px 2px rgba(28,34,48,.08),0 24px 52px rgba(28,34,48,.18)}
+.call-tile img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.call-name{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:10px;background:rgba(28,34,48,.72);color:#FFFFFF;font-size:14px;font-weight:600;line-height:1;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.call figcaption{align-self:flex-end;font-size:27px;transform:rotate(-2deg);transform-origin:right center}
 
 /* Story */
 .story{max-width:760px;margin:0 auto;padding:clamp(64px,8vw,112px) clamp(20px,5vw,56px);display:flex;flex-direction:column;gap:24px}
@@ -146,13 +148,12 @@ h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(
       </div>
     </div>
     <div class="hero-photo">
-      <figure class="polaroid">
-        <div class="photo">
-          <!-- To add your portrait, put a file named photo.jpg (portrait, 4:5) next to this page. It shows up on its own. -->
-          <img src="photo.jpg" alt="Portrait of Florian Cartier" onload="this.parentElement.classList.add('has-photo')" onerror="this.remove()">
-          <span class="photo-placeholder">new photo coming soon</span>
+      <figure class="call">
+        <div class="call-tile">
+          <img src="video-call.jpg" srcset="video-call-768.jpg 768w, video-call.jpg 1536w" sizes="(min-width: 1100px) 540px, 100vw" width="1536" height="864" alt="Illustration of Florian on a video call, waving hello from his desk, with a microphone, headphones, plants, a sleeping cat and his judo black belt behind him">
+          <span class="call-name" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>Florian Cartier</span>
         </div>
-        <figcaption class="pen">that's me. hi!</figcaption>
+        <figcaption class="pen">that's me (the illustrated version). hi!</figcaption>
       </figure>
     </div>
   </section>
